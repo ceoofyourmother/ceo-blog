@@ -1,6 +1,7 @@
 # Hugo output
 public/
 resources/
+*.obsidian*
 .hugo_build.lock
 
 # Editor
